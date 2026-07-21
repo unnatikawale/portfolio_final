@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Unnati Kawale - Portfolio. A passionate Full Stack Software Developer specializing in PHP Laravel, Java, Python, React.js, and modern UI/UX design. Explore my projects, skills, and experience.">
+    <title>Unnati Kawale | Full Stack Software Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Boxicons for Modern Vector Icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Ambient Glow Spheres -->
+    <div class="ambient-glows">
+        <div class="glow-sphere glow-sphere-1"></div>
+        <div class="glow-sphere glow-sphere-2"></div>
+        <div class="glow-sphere glow-sphere-3"></div>
+        <div class="glow-sphere glow-sphere-4"></div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="header" id="main-header">
+        <a href="#home" class="logo" id="header-logo">
+            Unnati <span>Kawale</span>
+        </a>
+
+        <i class='bx bx-menu' id="menu-icon"></i>
+        <nav class="navbar" id="main-navbar">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#certificates" class="nav-link">Certificates</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <button class="gradient-btn" onclick="location.href='#contact'" id="header-contact-btn">Contact Me</button>
+    </header>
+
+    <!-- Home/Hero Section -->
+    <section class="home" id="home">
+        <div class="home-content scroll-reveal fade-left">
+            <h1>Hi, It's <span>Unnati</span></h1>
+            <h3>I'm a <span class="typed-text" id="typed-target"></span></h3>
+            <p>
+                I’m a passionate Full Stack Software Developer specializing in Laravel, Java, Python, and React.js. I
+                love crafting clean, efficient, and user-centric web applications that solve real-world problems. Let's
+                build something exceptional together!
+            </p>
+            <div class="social-icons" id="social-container">
+                <a href="https://www.linkedin.com/in/unnatikawale-tech" target="_blank" aria-label="LinkedIn">
+                    <i class="bx bxl-linkedin"></i>
+                </a>
+                <a href="https://github.com/unnatikawale" target="_blank" aria-label="GitHub">
+                    <i class="bx bxl-github"></i>
+                </a>
+                <a href="https://www.instagram.com/kawale_unnati/" target="_blank" aria-label="Instagram">
+                    <i class="bx bxl-instagram"></i>
+                </a>
+                <a href="https://x.com/KawaleUnnati" target="_blank" aria-label="Twitter">
+                    <i class="bx bxl-twitter"></i>
+                </a>
+            </div>
+            <div class="btn-group">
+                <a href="#contact" class="btn primary" id="btn-hire">Hire Me</a>
+                <a href="#projects" class="btn secondary" id="btn-portfolio">View Projects</a>
+            </div>
+        </div>
+        <div class="home-img scroll-reveal fade-right">
+            <div class="home-img-wrapper">
+                <img src="images/Unnati_Kawale_SIMMC_2024-26 (1).jpg" alt="Unnati Kawale Portfolio Portrait"
+                    id="img-portrait-home">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-img scroll-reveal fade-left">
+            <div class="about-img-container">
+                <img src="images/Unnati_Kawale_SIMMC_2024-26 (1).jpg" alt="Unnati Kawale Portrait"
+                    id="img-portrait-about">
+            </div>
+        </div>
+        <div class="about-content scroll-reveal fade-right">
+            <h2>About <span>Me</span></h2>
+
+            <div class="about-tabs" id="tabs-navigation">
+                <button class="tab-btn active" data-tab="story" id="tab-btn-story">My Story</button>
+                <button class="tab-btn" data-tab="skills" id="tab-btn-skills">Skills</button>
+                <button class="tab-btn" data-tab="experience" id="tab-btn-experience">Experience</button>
+                <button class="tab-btn" data-tab="education" id="tab-btn-education">Education</button>
+            </div>
+
+            <!-- Story Tab Content -->
+            <div class="tab-content active" id="story">
+                <p class="about-text">
+                    I am a detail-oriented and self-motivated Software Developer with strong foundational knowledge in
+                    full-stack web development. I enjoy building responsive, user-friendly web interfaces and coding
+                    clean, optimized backend architectures.<br><br>
+                    With experience across PHP Laravel, Java, Python, and modern Javascript databases, I approach
+                    programming as a tool to streamline workflows and solve concrete consumer problems. I'm highly
+                    adaptable, enthusiastic about coding standards, and constantly learning new frameworks to advance my
+                    technical capabilities.
+                </p>
+            </div>
+
+            <!-- Skills Tab Content -->
+            <div class="tab-content" id="skills">
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Frontend</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="bx bxl-html5"></i> HTML5</span>
+                            <span class="skill-tag"><i class="bx bxl-css3"></i> CSS3</span>
+                            <span class="skill-tag"><i class="bx bxl-javascript"></i> JavaScript (ES6)</span>
+                            <span class="skill-tag"><i class="bx bxl-react"></i> React.js</span>
+                            <span class="skill-tag"><i class="bx bxl-bootstrap"></i> Bootstrap</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Backend</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="bx bxl-php"></i> PHP Laravel</span>
+                            <span class="skill-tag"><i class="bx bxl-java"></i> Java Core</span>
+                            <span class="skill-tag"><i class="bx bxl-python"></i> Python</span>
+                            <span class="skill-tag"><i class="bx bx-server"></i> REST APIs</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Tools & Databases</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag"><i class="bx bxs-data"></i> MySQL</span>
+                            <span class="skill-tag"><i class="bx bxl-git"></i> Git & GitHub</span>
+                            <span class="skill-tag"><i class="bx bx-test-tube"></i> Software Testing</span>
+                            <span class="skill-tag"><i class="bx bx-palette"></i> UI/UX Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Experience Tab Content -->
+            <div class="tab-content" id="experience">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">May 2026 - Present</div>
+                        <div class="timeline-title">Full Stack Developer</div>
+                        <div class="timeline-subtitle">Aura Infotech (Full-time Employee)</div>
+                        <p class="timeline-desc">Working on full-stack applications. Responsible for building
+                            high-performance server-side APIs, modular PHP Laravel logic, optimizing database indexes,
+                            and designing responsive customer UI experiences.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">July 2025 - Jan 2026</div>
+                        <div class="timeline-title">Junior Web Developer</div>
+                        <div class="timeline-subtitle">Darshand Digital Solutions Private Limited</div>
+                        <p class="timeline-desc">Assisted in developing dynamic, responsive database-driven website
+                            features. Collaborated on debugging production bugs, expanding client platforms, and writing
+                            clean, scalable Laravel code blocks.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education Tab Content -->
+            <div class="tab-content" id="education">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2024 - 2026</div>
+                        <div class="timeline-title">Master of Computer Applications (MCA)</div>
+                        <div class="timeline-subtitle">Suryadatta Institute of Management & Mass Communication (SIMMC),
+                            Pune</div>
+                        <p class="timeline-desc">Specializing in Advanced Software Engineering, Enterprise Java, Web
+                            Frameworks, and Database Systems. Actively leading developer clubs and project hackathons.
+                        </p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2021 - 2024</div>
+                        <div class="timeline-title">Bachelor of Computer Applications (BCA)</div>
+                        <div class="timeline-subtitle">Modern College, Savitribai Phule Pune University</div>
+                        <p class="timeline-desc">Graduated with a strong foundation in Object-Oriented Programming, Data
+                            Structures, Software Engineering cycles, and Database Architectures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="heading scroll-reveal fade-up">Specialization In</h2>
+        <div class="services-container">
+            <div class="service-box scroll-reveal fade-up" id="service-card-web">
+                <div class="service-info">
+                    <i class="bx bx-code-alt" id="icon-service-web"></i>
+                    <h3>Web App Development</h3>
+                    <p>
+                        Building modern, scalable, and responsive web applications using PHP Laravel, Java, and Python.
+                        Providing robust database integrations, structured APIs, and secure server-side logic.
+                    </p>
+                </div>
+            </div>
+
+            <div class="service-box scroll-reveal fade-up" id="service-card-frontend">
+                <div class="service-info">
+                    <i class="bx bx-layout" id="icon-service-frontend"></i>
+                    <h3>Frontend Engineering</h3>
+                    <p>
+                        Crafting intuitive and rich user interfaces utilizing React.js, modern JavaScript, and
+                        HTML5/CSS3. Focused on custom glassmorphic aesthetics, fluid micro-animations, and complete
+                        responsiveness.
+                    </p>
+                </div>
+            </div>
+
+            <div class="service-box scroll-reveal fade-up" id="service-card-backend">
+                <div class="service-info">
+                    <i class="bx bx-server" id="icon-service-backend"></i>
+                    <h3>API & Integration</h3>
+                    <p>
+                        Developing secure Restful APIs and integrating third-party payment channels like Stripe, PayPal,
+                        and notification engines. Ensuring absolute safety and optimized processing speed.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2 class="heading scroll-reveal fade-up">Featured <span>Projects</span></h2>
+        <div class="projects-box">
+
+            <div class="project-card scroll-reveal fade-up" id="project-card-dms">
+                <div class="project-img-wrapper">
+                    <img src="images/Project3.png" alt="Dealer Management System Screenshot" id="img-project-dms">
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="project-badge">PHP Laravel</span>
+                        <span class="project-badge">MySQL</span>
+                        <span class="project-badge">Bootstrap</span>
+                    </div>
+                    <h3>Prompt Master</h3>
+                    <p>
+                        Prompt Master is an AI prompt management platform that allows users to create, organize, and
+                        manage prompts in one place. It offers a responsive interface, prompt categorization, search
+                        functionality, and a user-friendly dashboard to improve productivity and streamline AI workflow.
+                    </p>
+                    <a href="https://github.com/unnatikawale/Prompt_Master" target="_blank" class="btn"
+                        id="btn-project-dms">Review Code</a>
+                </div>
+            </div>
+
+            <div class="project-card scroll-reveal fade-up" id="project-card-lpg">
+                <div class="project-img-wrapper">
+                    <img src="images/Project2.png" alt="LPG Gas Booking System Screenshot" id="img-project-lpg">
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="project-badge">HTML5/CSS3</span>
+                        <span class="project-badge">PHP Laravel</span>
+                        <span class="project-badge">JavaScript</span>
+                    </div>
+                    <h3>Aura-Infotechno</h3>
+                    <p>
+                        Aura Infotechno is a technology-driven company specializing in software development, web
+                        applications, mobile app solutions, and custom digital products. We deliver innovative,
+                        scalable, and user-friendly solutions tailored to business needs, helping startups and
+                        enterprises grow through modern technology and seamless digital experiences.
+                    </p>
+                    <a href="https://github.com/unnatikawale/Aura-Infotechno" target="_blank" class="btn"
+                        id="btn-project-lpg">Review Code</a>
+                </div>
+            </div>
+
+            <div class="project-card scroll-reveal fade-up" id="project-card-pay">
+                <div class="project-img-wrapper">
+                    <img src="images/Project1.png.png" alt="Payment Gateway Integration Screenshot"
+                        id="img-project-pay">
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="project-badge">HTML5/CSS3/JS</span>
+                        <span class="project-badge">PHP Laravel</span>
+                        <span class="project-badge">REST API</span>
+                    </div>
+                    <h3>Daily Activity Tracker</h3>
+                    <p>
+                        The Daily Activity Tracker is a web-based application designed to help users plan, monitor, and
+                        manage their day-to-day tasks efficiently. The system allows users to create a list of daily
+                        activities and track their completion status using an intuitive checkbox interface.
+                    </p>
+                    <a href="https://github.com/unnatikawale/Daily-Activity-Tracker/tree/main/laravel" target="_blank"
+                        class="btn" id="btn-project-pay">Review Code</a>
+                </div>
+            </div>
+
+            <div class="project-card scroll-reveal fade-up" id="project-card-port">
+                <div class="project-img-wrapper">
+                    <img src="images/Project4.png" alt="Modern Glassmorphism Portfolio Screenshot"
+                        id="img-project-port">
+                </div>
+                <div class="project-info">
+                    <div class="project-tags">
+                        <span class="project-badge">HTML5 / CSS3</span>
+                        <span class="project-badge">Vanilla JS</span>
+                        <span class="project-badge">Animations</span>
+                    </div>
+                    <h3>Premium Glass Portfolio</h3>
+                    <p>
+                        The very portfolio you are browsing, custom designed from scratch. Utilizing Outfit modern
+                        typography, high-impact glassmorphic panels, keyframe effects, scroll indicators, and
+                        interactive tab engines.
+                    </p>
+                    <a href="https://github.com/unnatikawale/Premium-Glass-Portfolio" target="_blank" class="btn"
+                        id="btn-project-port">Review Code</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section class="certificates" id="certificates">
+        <h2 class="heading scroll-reveal fade-up">My <span>Certificates</span></h2>
+
+        <div class="certificates-container">
+
+            <!-- Certificate 1: Programming in Java -->
+            <div class="certificate-card scroll-reveal fade-up" id="cert-card-java">
+                <div class="cert-img-wrapper">
+                    <img src="images/Programming In Java_page-0001.jpg" alt="Programming in Java Certificate"
+                        onerror="this.src='data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27800%27 height=%27600%27 viewBox=%270 0 800 600%27%3E%3Crect width=%27100%25%27 height=%27100%25%27 fill=%27%230b071e%27/%3E%3Ctext x=%2750%25%27 y=%2750%27 font-family=%27Arial%27 font-size=%2722%27 fill=%27%23bdb7d9%27 dominant-baseline=%27middle%27 text-anchor=%27middle%27%3EProgramming in Java Certificate%3C/text%3E%3C/svg%3E';">
+
+                    <div class="cert-overlay">
+                        <button class="btn cert-view-btn" data-cert="images/Programming In Java_page-0001.jpg"
+                            data-title="Programming in Java" data-issuer="NPTEL">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+
+                <div class="cert-info">
+                    <div class="cert-badge-row">
+                        <span class="cert-badge">Java Development</span>
+                    </div>
+
+                    <h3>Programming in Java</h3>
+                    <p class="cert-issuer">NPTEL Certification</p>
+                    <p class="cert-date">Issued: Jan – Apr 2026</p>
+                </div>
+            </div>
+
+            <!-- Certificate 2: Cyber Security HackFest -->
+            <div class="certificate-card scroll-reveal fade-up" id="cert-card-hackfest">
+                <div class="cert-img-wrapper">
+                    <img src="images/Cyber Security HackFest_page-0001.jpg" alt="Cyber Security HackFest Certificate"
+                        onerror="this.src='data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27800%27 height=%27600%27 viewBox=%270 0 800 600%27%3E%3Crect width=%27100%25%27 height=%27100%25%27 fill=%27%230b071e%27/%3E%3Ctext x=%2750%25%27 y=%2750%25%27 font-family=%27Arial%27 font-size=%2722%27 fill=%27%23bdb7d9%27 dominant-baseline=%27middle%27 text-anchor=%27middle%27%3ECyber Security HackFest Certificate%3C/text%3E%3C/svg%3E';">
+
+                    <div class="cert-overlay">
+                        <button class="btn cert-view-btn" data-cert="images/Cyber Security HackFest_page-0001.jpg"
+                            data-title="Cyber Security HackFest" data-issuer="HackFest">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+
+                <div class="cert-info">
+                    <div class="cert-badge-row">
+                        <span class="cert-badge">Cyber Security</span>
+                    </div>
+
+                    <h3>Cyber Security HackFest</h3>
+                    <p class="cert-issuer">HackFest Participation Certificate</p>
+                    <p class="cert-date">Issued: 2025</p>
+                </div>
+            </div>
+
+            <!-- Certificate 3: Cyber Security -->
+            <div class="certificate-card scroll-reveal fade-up" id="cert-card-cybersecurity">
+                <div class="cert-img-wrapper">
+                    <img src="images/cybersecurity.jpg" alt="Cyber Security Certificate"
+                        onerror="this.src='data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27800%27 height=%27600%27 viewBox=%270 0 800 600%27%3E%3Crect width=%27100%25%27 height=%27100%25%27 fill=%27%230b071e%27/%3E%3Ctext x=%2750%25%27 y=%2750%25%27 font-family=%27Arial%27 font-size=%2722%27 fill=%27%23bdb7d9%27 dominant-baseline=%27middle%27 text-anchor=%27middle%27%3ECyber Security Certificate%3C/text%3E%3C/svg%3E';">
+
+                    <div class="cert-overlay">
+                        <button class="btn cert-view-btn" data-cert="images/cybersecurity.jpg"
+                            data-title="Cyber Security" data-issuer="Professional Training">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+
+                <div class="cert-info">
+                    <div class="cert-badge-row">
+                        <span class="cert-badge">Security & Networking</span>
+                    </div>
+
+                    <h3>Cyber Security</h3>
+                    <p class="cert-issuer">Udemy</p>
+                    <p class="cert-date">Issued: 2025</p>
+                </div>
+            </div>
+
+            <!-- Certificate 4 -->
+            <div class="certificate-card scroll-reveal fade-up" id="cert-card-extra">
+                <div class="cert-img-wrapper">
+                    <img src="images/UIUX.jpg" alt="Professional Certificate"
+                        onerror="this.src='data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27800%27 height=%27600%27 viewBox=%270 0 800 600%27%3E%3Crect width=%27100%25%27 height=%27100%25%27 fill=%27%230b071e%27/%3E%3Ctext x=%2750%25%27 y=%2750%25%27 font-family=%27Arial%27 font-size=%2722%27 fill=%27%23bdb7d9%27 dominant-baseline=%27middle%27 text-anchor=%27middle%27%3EProfessional Certificate%3C/text%3E%3C/svg%3E';">
+
+                    <div class="cert-overlay">
+                        <button class="btn cert-view-btn" data-cert="images/UIUX.jpg"
+                            data-title="Professional Certificate" data-issuer="Certification Program">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+
+                <div class="cert-info">
+                    <div class="cert-badge-row">
+                        <span class="cert-badge">UI/UX Design</span>
+                    </div>
+
+                    <h3>UI/UX Design Beginner To Expert</h3>
+                    <p class="cert-issuer">Udemy</p>
+                    <p class="cert-date">Issued: 2025</p>
+                </div>
+            </div>
+
+            <!-- Certificate 5 -->
+            <div class="certificate-card scroll-reveal fade-up" id="cert-card-new">
+                <div class="cert-img-wrapper">
+                    <img src="images/Certificate_page-0001.jpg" alt="Additional Certification"
+                        onerror="this.src='data:image/svg+xml;charset=utf-8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27800%27 height=%27600%27 viewBox=%270 0 800 600%27%3E%3Crect width=%27100%25%27 height=%27100%25%27 fill=%27%230b071e%27/%3E%3Ctext x=%2750%25%27 y=%2750%25%27 font-family=%27Arial%27 font-size=%2722%27 fill=%27%23bdb7d9%27 dominant-baseline=%27middle%27 text-anchor=%27middle%27%3EAdditional Certificate%3C/text%3E%3C/svg%3E';">
+
+                    <div class="cert-overlay">
+                        <button class="btn cert-view-btn" data-cert="images/Certificate_page-0001.jpg"
+                            data-title="Python Using AI" data-issuer="Be10X">
+                            View Certificate
+                        </button>
+                    </div>
+                </div>
+
+                <div class="cert-info">
+                    <div class="cert-badge-row">Python</span>
+                    </div>
+
+                    <h3>Python Using AI</h3>
+                    <p class="cert-issuer">Be10X</p>
+                    <p class="cert-date">Issued: 2025</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading scroll-reveal fade-up">Get In <span>Touch</span></h2>
+
+        <div class="contact-container">
+            <!-- Left: Contact Details Cards -->
+            <div class="contact-info scroll-reveal fade-left">
+                <h3>Let's discuss your next project!</h3>
+                <p>
+                    I'm currently seeking internships, entry-level full-time roles, or exciting collaboration projects.
+                    Drop me a line, and let's turn your vision into reality.
+                </p>
+                <div class="info-cards">
+                    <div class="info-card" id="contact-card-email">
+                        <i class="bx bx-envelope" id="icon-contact-email"></i>
+                        <div class="info-details">
+                            <h4>Email Me</h4>
+                            <p>unnatikawale.work@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-card" id="contact-card-phone">
+                        <i class="bx bx-phone" id="icon-contact-phone"></i>
+                        <div class="info-details">
+                            <h4>Call Me</h4>
+                            <p>Available on Request</p>
+                        </div>
+                    </div>
+                    <div class="info-card" id="contact-card-location">
+                        <i class="bx bx-map" id="icon-contact-location"></i>
+                        <div class="info-details">
+                            <h4>Location</h4>
+                            <p>Pune, Maharashtra, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Contact Form -->
+            <div class="contact-form-wrapper scroll-reveal fade-right">
+                <form action="#" id="portfolio-contact-form">
+                    <div class="form-row">
+                        <div class="input-box">
+                            <input type="text" placeholder="Full Name" required id="contact-name">
+                        </div>
+                        <div class="input-box">
+                            <input type="email" placeholder="Email Address" required id="contact-email">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-box">
+                            <input type="tel" placeholder="Phone Number" id="contact-phone">
+                        </div>
+                        <div class="input-box">
+                            <input type="text" placeholder="Subject" required id="contact-subject">
+                        </div>
+                    </div>
+                    <div class="input-box">
+                        <textarea placeholder="Your Message" required id="contact-message"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" id="contact-submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="social-icons" id="footer-socials">
+            <a href="https://www.linkedin.com/in/unnatikawale-tech" target="_blank" aria-label="LinkedIn Footer">
+                <i class="bx bxl-linkedin"></i>
+            </a>
+            <a href="https://github.com/unnatikawale" target="_blank" aria-label="GitHub Footer">
+                <i class="bx bxl-github"></i>
+            </a>
+            <a href="https://www.instagram.com/kawale_unnati/" target="_blank" aria-label="Instagram Footer">
+                <i class="bx bxl-instagram"></i>
+            </a>
+            <a href="https://x.com/KawaleUnnati" target="_blank" aria-label="Twitter Footer">
+                <i class="bx bxl-twitter"></i>
+            </a>
+        </div>
+
+        <div class="footer-nav" id="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-divider"></div>
+        <p class="copyright" id="footer-copyright-text">Copyright &copy; 2026 Unnati Kawale. All rights reserved.</p>
+    </footer>
+
+    <!-- Toast Success Message Overlay -->
+    <div class="toast-msg" id="success-toast">
+        Message Sent Successfully!
+    </div>
+
+    <!-- Lightbox Modal for Certificates -->
+    <div class="cert-modal" id="cert-lightbox-modal" aria-hidden="true" role="dialog">
+        <button class="cert-modal-close" id="cert-modal-close" aria-label="Close modal">
+            <i class='bx bx-x'></i>
+        </button>
+        <div class="cert-modal-content">
+            <div class="cert-modal-viewer">
+                <img id="lightbox-img" src="" alt="Certificate Large View">
+            </div>
+            <div class="cert-modal-caption" id="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Custom Trailing Cursor Elements -->
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-outline" id="cursor-outline"></div>
+
+    <!-- Script Logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>
